@@ -1,10 +1,14 @@
 # MAST Skills
 
-Ten standalone [Agent Skills](https://agentskills.io/specification) for reviewing proposals, comparing alternatives and improving drafts in OpenCode. Each skill works with the model already active in your session. No build, provider configuration, extra agents or MCP server is required.
+Ten model-agnostic [Agent Skills](https://agentskills.io/specification) for reviewing proposals, comparing alternatives, and refining drafts through structured reasoning. Each skill works independently with the model already active in your session. No build, provider configuration, extra agents or MCP server is required.
 
 **Start with [`mast`](skills/mast/SKILL.md)** if you want help choosing a technique. Use [`mast-validate`](skills/mast-validate/SKILL.md) for feedback without edits, [`mast-debate`](skills/mast-debate/SKILL.md) for a verdict or [`mast-actor-critic`](skills/mast-actor-critic/SKILL.md) for a revised draft.
 
-## Install in OpenCode
+## Installation
+
+Each folder in [`skills/`](skills/) is a standalone skill. Copy the entire folder into your tool’s skills directory.
+
+### Example: OpenCode
 
 Clone the catalog, then copy a single skill into your project. Replace `/path/to/project` with the target directory:
 
