@@ -1,0 +1,18 @@
+# Local sessions and working documents
+/.opencode/
+/docs/plans/
+/docs/AUDITORIA_SKILLS.md
+/docs/.gitkeep
+
+# Local configuration and credentials
+.env
+.env.*
+*.pem
+*.key
+*.p12
+
+# Development artifacts
+.DS_Store
+node_modules/
+coverage/
+*.log
